@@ -149,3 +149,15 @@ section{padding:clamp(4.5rem,10vw,9rem) 0}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;translate:0}.aura,.printer-anim{display:none}}
 
 .care-dl{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:2rem}.care-dl .btn{display:inline-flex;align-items:center;gap:.55rem}.care-dl svg{width:18px;height:18px;fill:currentColor}.care-dl span{font-size:.85rem;color:#78715f}
+
+/* Social-Icons (Instagram, Etsy …) */
+.bar-end{display:flex;align-items:center;gap:.6rem}
+.social{display:flex;gap:.45rem;align-items:center}.social[hidden]{display:none}
+.soc{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1.5px solid currentColor;color:inherit;text-decoration:none;transition:.3s cubic-bezier(.2,.8,.2,1)}
+.soc svg{width:19px;height:19px;fill:currentColor}
+.soc:hover{background:var(--gold);border-color:var(--gold);color:var(--coal);transform:translateY(-2px) scale(1.06)}
+.soc-instagram:hover{background:linear-gradient(45deg,#f9a13a,#e1306c 50%,#833ab4);border-color:transparent;color:#fff}
+.soc-etsy:hover{background:#f1641e;border-color:#f1641e;color:#fff}
+.social-lg{justify-content:center;gap:.8rem;margin-top:1.8rem}.social-lg .soc{width:54px;height:54px}.social-lg .soc svg{width:24px;height:24px}
+.social-foot{justify-content:center;margin-bottom:1.1rem}.social-foot .soc{width:38px;height:38px;margin:0;color:#c9bca5}
+@media(max-width:420px){.bar-end{gap:.4rem}.soc{width:38px;height:38px}.bar .icon-btn span{display:none}.bar .icon-btn{padding:.6rem;border-radius:50%}}

@@ -9,6 +9,14 @@
 window.NC = {
   whatsapp: "4915679824183",           // Nummer ohne + und ohne Nullen am Anfang
   email: "nc.living3d@gmail.com",
+
+  // Social-Media-Symbole oben in der Kopfzeile, im Kontaktbereich und in der Fußzeile.
+  // Einfach den Link eintragen – leer lassen ("") = Symbol wird ausgeblendet.
+  // Möglich sind: Instagram, Etsy, Facebook, TikTok
+  social: [
+    { name: "Instagram", url: "" },   // z. B. "https://www.instagram.com/DEIN_NAME"
+    { name: "Etsy",      url: "https://nclivingde.etsy.com" }
+  ],
   plattformen: [
     { name: "eBay",         url: "", text: "Unsere Artikel bei eBay" },
     { name: "Kleinanzeigen", url: "", text: "Direkt aus der Region" },
