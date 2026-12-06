@@ -21,7 +21,7 @@ window.NC = {
       // Beispiel mit mehreren Fotos: bilder: ["herzkette-1.jpg","herzkette-2.jpg","herzkette-3.jpg"]
       bilder: ["Herz2","Herz3"],
       text: "Gedruckte Herzen, aneinander aufgereih, oder als Paar nebeneinander.",
-      link: ""
+      link: "https://www.etsy.com/de/listing/4620367213/fensterdeko-herzen-4er-kette-weiss-o?ref=share_ios_native_control"
     },
     {
       titel: "Tannenbaumkette",
@@ -30,6 +30,14 @@ window.NC = {
       bilder: ["Tannenbaum1","Tannenbaum2","Tannenbaum3"],
       text: "Gedruckte Tannenbäume, aneinander aufgereiht, oder als Paar nebeneinander",
       link: ""
-    } 
+    },
+     {
+      titel: "Engel",
+      kategorie: "Tischdeko",
+      // Beispiel mit mehreren Fotos: bilder: ["herzkette-1.jpg","herzkette-2.jpg","herzkette-3.jpg"]
+      bilder: ["Engel1","Engel2","Engel3"],
+      text: "Ein wunderschön designter Engel mit einem Leuchtenden Herzen",
+      link: ""
+    }
   ]
 };
