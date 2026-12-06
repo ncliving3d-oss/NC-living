@@ -14,7 +14,7 @@ window.NC = {
   // Einfach den Link eintragen – leer lassen ("") = Symbol wird ausgeblendet.
   // Möglich sind: Instagram, Etsy, Facebook, TikTok
   social: [
-    { name: "Instagram", url: "" },   // z. B. "https://www.instagram.com/DEIN_NAME"
+    { name: "Instagram", url: "https://www.instagram.com/nc_living3d?fqnt=MTZma3l4eno2N3B4bw%3D%3D&utm_source=qr" },   // z. B. "https://www.instagram.com/DEIN_NAME"
     { name: "Etsy",      url: "https://nclivingde.etsy.com" }
   ],
   plattformen: [
