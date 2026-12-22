@@ -45,7 +45,7 @@ window.NC = {
       // Beispiel mit mehreren Fotos: bilder: ["herzkette-1.jpg","herzkette-2.jpg","herzkette-3.jpg"]
       bilder: ["Engel1","Engel2","Engel3"],
       text: "Ein wunderschön designter Engel mit einem Leuchtenden Herzen",
-      link: ""
+      link: "https://www.etsy.com/de/listing/4634624033/engel-deko-mit-herz-3d-druck-lichtobjekt?ref=shop_home_active_1&frs=1&logging_key=9d0b58794aa8b6ac903ee94941d9c7e265e19eb6%3A4634624033"
     },
      {
       titel: "Haus",
@@ -53,7 +53,7 @@ window.NC = {
       // Beispiel mit mehreren Fotos: bilder: ["herzkette-1.jpg","herzkette-2.jpg","herzkette-3.jpg"]
       bilder: ["Haus1","Haus2","Haus3"],
       text: "Ein wunderschön designtes 2 Teilig Steck Haus - Perfekt als Paar oder einzeln aufstellbar",
-      link: ""
+      link: "https://www.etsy.com/de/listing/4638448913/haus-deko-zum-stecken-3d-druck-o?ref=shop_home_active_2&frs=1&logging_key=041b420bb650a98fefa4a87b0f083f72db0e87f2%3A4638448913"
     }
   ]
 };
