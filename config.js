@@ -25,7 +25,7 @@ window.NC = {
   produkte: [
     {
       titel: "Herzkette",
-      kategorie: "Herzen",
+      kategorie: "Fensterdekoration",
       // Beispiel mit mehreren Fotos: bilder: ["herzkette-1.jpg","herzkette-2.jpg","herzkette-3.jpg"]
       bilder: ["Herz2","Herz3"],
       text: "Gedruckte Herzen, aneinander aufgereih, oder als Paar nebeneinander.",
@@ -33,7 +33,7 @@ window.NC = {
     },
     {
       titel: "Tannenbaumkette",
-      kategorie: "Tannenbäume",
+      kategorie: "Fensterdekoration",
       // Beispiel mit mehreren Fotos: bilder: ["herzkette-1.jpg","herzkette-2.jpg","herzkette-3.jpg"]
       bilder: ["Tannenbaum1","Tannenbaum2","Tannenbaum3"],
       text: "Gedruckte Tannenbäume, aneinander aufgereiht, oder als Paar nebeneinander",
@@ -41,7 +41,7 @@ window.NC = {
     },
      {
       titel: "Engel",
-      kategorie: "Tischdeko",
+      kategorie: "Wohndekoration",
       // Beispiel mit mehreren Fotos: bilder: ["herzkette-1.jpg","herzkette-2.jpg","herzkette-3.jpg"]
       bilder: ["Engel1","Engel2","Engel3"],
       text: "Ein wunderschön designter Engel mit einem Leuchtenden Herzen",
@@ -49,7 +49,7 @@ window.NC = {
     },
      {
       titel: "Haus",
-      kategorie: "Tischdeko",
+      kategorie: "Wohndekoration",
       // Beispiel mit mehreren Fotos: bilder: ["herzkette-1.jpg","herzkette-2.jpg","herzkette-3.jpg"]
       bilder: ["Haus1","Haus2","Haus3"],
       text: "Ein wunderschön designtes 2 Teilig Steck Haus - Perfekt als Paar oder einzeln aufstellbar",
