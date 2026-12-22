@@ -46,6 +46,14 @@ window.NC = {
       bilder: ["Engel1","Engel2","Engel3"],
       text: "Ein wunderschön designter Engel mit einem Leuchtenden Herzen",
       link: ""
+    },
+     {
+      titel: "Haus",
+      kategorie: "Tischdeko",
+      // Beispiel mit mehreren Fotos: bilder: ["herzkette-1.jpg","herzkette-2.jpg","herzkette-3.jpg"]
+      bilder: ["Haus1","Haus2","Haus3"],
+      text: "Ein wunderschön designtes 2 Teilig Steck Haus - Perfekt als Paar oder einzeln aufstellbar",
+      link: ""
     }
   ]
 };
